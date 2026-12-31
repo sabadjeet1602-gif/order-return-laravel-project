@@ -1,0 +1,6 @@
+{
+  "name": "ORDER RETURN",
+  "description": "Order Return management portal with validated forms, record listings, full CRUD actions, and Laravel Blade templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
